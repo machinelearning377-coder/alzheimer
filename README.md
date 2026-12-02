@@ -2,9 +2,6 @@
 
 This repository contains the research implementation accompanying the study **“A Two-Stage Fairness-Aware Multimodal Learning Framework for Neurological Representation and APOE ε4 Carrier-Status Prediction.”** The framework transfers disease-informed EEG representations into a missing-modality-aware multimodal model and applies fairness-aware low-rank adaptation (FairLoRA) for APOE ε4 carrier-status prediction.
 
-**Repository:** https://github.com/machinelearning377-coder/alzheimer  
-**Primary contact:** Syed Affan Hashmi — affanhashmi666@gmail.com
-
 > **Research-use notice.** This code is intended for research and reproducibility. It is not a medical device, diagnostic service, or substitute for professional clinical assessment. Reported results should not be interpreted as evidence of clinical readiness.
 
 ## Framework overview
