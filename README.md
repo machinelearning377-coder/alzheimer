@@ -2,8 +2,6 @@
 
 This repository contains the research implementation accompanying the study **“A Two-Stage Fairness-Aware Multimodal Learning Framework for Neurological Representation and APOE ε4 Carrier-Status Prediction.”** The framework transfers disease-informed EEG representations into a missing-modality-aware multimodal model and applies fairness-aware low-rank adaptation (FairLoRA) for APOE ε4 carrier-status prediction.
 
-> **Research-use notice.** This code is intended for research and reproducibility. It is not a medical device, diagnostic service, or substitute for professional clinical assessment. Reported results should not be interpreted as evidence of clinical readiness.
-
 ## Framework overview
 
 The method is organized into two sequential learning stages:
@@ -42,7 +40,7 @@ The experiments use the following publicly available OpenNeuro datasets:
 
 The download script retrieves the public dataset files from the OpenNeuro S3 endpoint. For ds004796, it requests the metadata and selected EEG, fMRI, field-map, and related files required by the pipeline. The preprocessing implementation expects 69 resting-state anterior-to-posterior (AP) fMRI acquisitions with the dimensions specified in the source code. The scripts validate key cohort counts and expected data structures before proceeding.
 
-**Please follow the data-use terms and citation requirements of OpenNeuro and the original dataset contributors.** Raw participant data are not included in this repository and should not be committed to GitHub.
+**Please follow the data-use terms of OpenNeuro and the original dataset contributors.** Raw participant data are not included in this repository and should not be committed to GitHub.
 
 ## Repository contents
 
@@ -240,21 +238,3 @@ Checkpoint and evaluation filenames are defined in the corresponding Python scri
 - The 10,024 trainable-parameter count refers to the Stage 2 network during FairLoRA adaptation and excludes the separately frozen Stage 1 EEG encoder, as stated in the manuscript.
 - Exact numerical results may vary with library versions, CUDA runtime, hardware, dataset release, or changes to the preprocessing and training code.
 - The repository does not contain the raw datasets or trained checkpoints. These are generated or downloaded when the pipeline is run.
-
-## Citation
-
-When using this code, please cite the associated manuscript:
-
-> Syed Affan Hashmi, Hafiz Shouzib Wasif, and Muhammad Arslan. *A Two-Stage Fairness-Aware Multimodal Learning Framework for Neurological Representation and APOE ε4 Carrier-Status Prediction.*
-
-A DOI or formal publication reference should be added here when one is assigned.
-
-## Code and data availability
-
-- **Source code:** [https://github.com/machinelearning377-coder/alzheimer](https://github.com/machinelearning377-coder/alzheimer)
-- **OpenNeuro ds004504:** [https://openneuro.org/datasets/ds004504/versions/1.0.6](https://openneuro.org/datasets/ds004504/versions/1.0.6)
-- **OpenNeuro ds004796 (PEARL-Neuro):** [https://openneuro.org/datasets/ds004796](https://openneuro.org/datasets/ds004796)
-
-## Contact
-
-For questions about the implementation, please contact **Syed Affan Hashmi** at [affanhashmi666@gmail.com](mailto:affanhashmi666@gmail.com).
